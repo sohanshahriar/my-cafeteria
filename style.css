@@ -1,0 +1,18 @@
+.menu-item{
+    border: 5px solid darkblue;
+    margin: 10px;
+    padding: 10px;
+    background-color: aqua;
+    border-radius: 20px;
+
+}
+
+.item-nmbr{
+    color: red;
+
+}
+
+.item-detail{
+    color: rgb(117, 0, 45);
+}
+
